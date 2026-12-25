@@ -1,0 +1,132 @@
+{
+  "dataset": {
+    "name": "10x Genomics PBMC 3k, healthy donor, filtered gene-barcode matrix (hg19)",
+    "source_url": "https://cf.10xgenomics.com/samples/cell/pbmc3k/pbmc3k_filtered_gene_bc_matrices.tar.gz",
+    "archive_sha256": "847d6ebd9a1ec9a768f2be7e40ca42cbfe75ebeb6d76a4c24167041699dc28b5",
+    "cells_before_filtering": 2700,
+    "gene_symbols_before_filtering": 32643
+  },
+  "filtering": {
+    "cell_rule": "200 < n_genes < 2500 and percent_mt < 5",
+    "gene_rule": "detected in at least 3 retained cells",
+    "cells_after_filtering": 2638,
+    "genes_after_filtering": 13652,
+    "median_counts_per_cell_after": 2214.0,
+    "median_genes_per_cell_after": 820.0,
+    "median_percent_mt_after": 2.0086194103680253
+  },
+  "analysis": {
+    "normalisation": "CP10k + log1p",
+    "highly_variable_genes": 2000,
+    "pcs_computed": 50,
+    "pcs_used_for_graph": 30,
+    "variance_explained_pc1_pc30": 0.1283764997809042,
+    "knn_k": 15,
+    "graph": "shared-nearest-neighbour Jaccard graph",
+    "clustering": "Multi-level Louvain modularity, resolution 1.5, seed 42",
+    "clusters_found": 10,
+    "cluster_sizes": {
+      "0": 537,
+      "1": 346,
+      "2": 171,
+      "3": 288,
+      "4": 15,
+      "5": 440,
+      "6": 455,
+      "7": 156,
+      "8": 199,
+      "9": 31
+    }
+  },
+  "putative_annotations": {
+    "0": "CD4 T cells",
+    "1": "B cells",
+    "2": "CD8 T cells",
+    "3": "CD8 T cells",
+    "4": "Platelets",
+    "5": "CD14+ monocytes",
+    "6": "CD4 T cells",
+    "7": "NK cells",
+    "8": "FCGR3A+ monocytes",
+    "9": "Dendritic cells"
+  },
+  "top_marker_genes": {
+    "0": [
+      "LDHB",
+      "CD3D",
+      "LTB",
+      "CD3E",
+      "NOSIP"
+    ],
+    "1": [
+      "HLA-DRA",
+      "CD74",
+      "CD79A",
+      "HLA-DPB1",
+      "CD79B"
+    ],
+    "2": [
+      "CD8B",
+      "CD3D",
+      "CD8A",
+      "CD7",
+      "RP11-291B21.2"
+    ],
+    "3": [
+      "CCL5",
+      "NKG7",
+      "CST7",
+      "GZMA",
+      "IL32"
+    ],
+    "4": [
+      "PPBP",
+      "PF4",
+      "GNG11",
+      "GPX1",
+      "SDPR"
+    ],
+    "5": [
+      "S100A9",
+      "LYZ",
+      "S100A8",
+      "CST3",
+      "TYROBP"
+    ],
+    "6": [
+      "IL32",
+      "LTB",
+      "CD3D",
+      "IL7R",
+      "LDHB"
+    ],
+    "7": [
+      "GNLY",
+      "NKG7",
+      "GZMB",
+      "PRF1",
+      "FGFBP2"
+    ],
+    "8": [
+      "LST1",
+      "AIF1",
+      "CST3",
+      "FCER1G",
+      "TYROBP"
+    ],
+    "9": [
+      "CST3",
+      "HLA-DRA",
+      "LYZ",
+      "HLA-DPB1",
+      "HLA-DPA1"
+    ]
+  },
+  "limitations": [
+    "Single healthy donor and single library; no biological replication or batch modelling.",
+    "Canonical-marker labels are putative cluster annotations, not reference-mapped or experimentally validated cell identities.",
+    "Doublets and ambient RNA were not explicitly modelled.",
+    "Marker p-values use a Welch-statistic normal approximation and are for ranking, not confirmatory inference.",
+    "PCA is used for visualisation; distances in PC1-PC2 should not be interpreted as a UMAP embedding."
+  ]
+}
