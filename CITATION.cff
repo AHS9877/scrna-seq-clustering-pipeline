@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "scRNA-seq Clustering Pipeline"
+type: software
+authors:
+  - family-names: "Soltani"
+    given-names: "Amirhossein"
+repository-code: "https://github.com/AHS9877/scrna-seq-clustering-pipeline"
+license: MIT
+abstract: >-
+  Transparent single-cell RNA-seq workflow including a reproducible real-data
+  analysis of the public 10x Genomics PBMC 3k dataset: QC, normalisation,
+  highly variable genes, PCA, SNN-Louvain clustering, marker genes and
+  canonical-marker annotation.
+keywords:
+  - single-cell RNA-seq
+  - PBMC
+  - clustering
+  - bioinformatics
+  - Louvain
